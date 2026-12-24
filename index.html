@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Padaria Pão Crocante · São Roque, Itabuna</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Mulish:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--cacau:#1d1210;--crosta:#e0a03c;--tomate:#c8283a;--creme:#f7efe2;--tx:#2a1a14;--m:22px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font-family:Mulish,sans-serif;background:var(--creme);color:var(--tx);line-height:1.5;font-size:17px}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:Bungee,sans-serif;font-weight:400;line-height:1.05;letter-spacing:.01em}
+.wrap{padding:64px var(--m);max-width:1180px;margin:0 auto}
+.btn{display:inline-block;background:var(--tomate);color:#fff;font-weight:800;text-decoration:none;padding:15px 22px;border-radius:4px;border:2px solid var(--tomate);text-align:center}
+.btn.o{background:transparent;border-color:var(--crosta);color:var(--crosta)}
+.lab{font-family:Bungee,sans-serif;font-size:13px;letter-spacing:.12em;color:var(--tomate);margin-bottom:12px}
+.dark .lab{color:var(--crosta)}
+.dark{background:var(--cacau);color:var(--creme)}
+/* topo */
+.topo{display:grid;grid-template-columns:minmax(0,1fr)}
+.topo .foto{aspect-ratio:4/4.6;overflow:hidden}
+.topo .foto img{width:100%;height:100%;object-fit:cover}
+.topo .tx{padding:34px var(--m) 46px}
+.topo h1{font-size:clamp(38px,11.5vw,70px);color:var(--creme)}
+.topo h1 em{font-style:normal;color:var(--crosta)}
+.topo p{margin:18px 0 26px;max-width:34ch;font-size:18px;color:#eadcc6}
+.topo .bt{display:flex;gap:12px;flex-wrap:wrap}
+.tira{background:var(--crosta);color:var(--cacau);font-family:Bungee,sans-serif;text-align:center;padding:16px var(--m);font-size:clamp(15px,4.2vw,22px);line-height:1.2}
+@media(min-width:900px){.topo{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);min-height:640px}.topo .tx{order:1;align-self:center;padding:60px 56px 60px max(var(--m),calc((100vw - 1180px)/2))}.topo .foto{order:2;aspect-ratio:auto;height:100%}}
+/* vitrine */
+.vit h2,.casa h2,.gal h2,.dep h2,.ped h2,.duv h2,.hor h2{font-size:clamp(30px,8vw,52px);margin-bottom:12px}
+.vit .sub{max-width:44ch;margin-bottom:34px}
+.cards{display:grid;grid-template-columns:minmax(0,1fr);gap:26px}
+.card{background:#fff;box-shadow:8px 8px 0 var(--tomate);display:flex;flex-direction:column;min-width:0}
+.card .pic{aspect-ratio:4/4.4;overflow:hidden}
+.card .pic img{width:100%;height:100%;object-fit:cover}
+.card .in{padding:20px 20px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card h3{font-size:24px}
+.card p{font-size:16px}
+.card .btn{margin-top:auto}
+@media(min-width:700px){.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:34px}.card:last-child{grid-column:1/-1;flex-direction:row}.card:last-child .pic{width:50%;aspect-ratio:auto}.card:last-child .in{justify-content:center}}
+@media(min-width:1000px){.cards{grid-template-columns:repeat(6,minmax(0,1fr))}.card{grid-column:span 2}.card:nth-child(4),.card:nth-child(5){grid-column:span 3;flex-direction:row}.card:nth-child(4) .pic,.card:nth-child(5) .pic{width:50%;aspect-ratio:auto}.card:last-child{grid-column:span 3}}
+/* frase */
+.frase{padding:80px var(--m);text-align:center}
+.frase p{font-family:Bungee,sans-serif;font-size:clamp(28px,7.6vw,56px);line-height:1.12;max-width:20ch;margin:0 auto;color:var(--creme)}
+.frase small{display:block;margin-top:22px;color:var(--crosta);font-weight:800;letter-spacing:.08em}
+/* casa */
+.casa .g{display:grid;gap:26px;grid-template-columns:minmax(0,1fr);align-items:center}
+.casa .pic img{width:100%;aspect-ratio:16/10;object-fit:cover;border:6px solid var(--cacau)}
+.casa p{max-width:46ch;margin-bottom:14px}
+@media(min-width:900px){.casa .g{grid-template-columns:1.3fr 1fr;gap:54px}}
+/* galeria */
+.gal{background:#efe0c8}
+.gr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.gr img{width:100%;aspect-ratio:1/1.1;object-fit:cover}
+.gr .w{grid-column:1/-1}.gr .w img{aspect-ratio:16/10}
+@media(min-width:900px){.gr{grid-template-columns:repeat(4,minmax(0,1fr))}.gr .w{grid-column:span 2}.gr .w img{aspect-ratio:2/1.1}}
+/* depoimentos */
+.dep .l{display:grid;gap:22px;grid-template-columns:minmax(0,1fr);margin-top:26px}
+.dep blockquote{background:#2b1b17;padding:26px 24px;border-left:6px solid var(--crosta)}
+.dep blockquote p{font-size:18px}
+.dep cite{display:block;margin-top:14px;font-style:normal;font-weight:800;color:var(--crosta)}
+.est{color:var(--crosta);letter-spacing:.2em;margin-bottom:8px}
+@media(min-width:800px){.dep .l{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* pedido */
+.ped form{background:#fff;border:3px solid var(--cacau);padding:26px 22px;max-width:640px;box-shadow:8px 8px 0 var(--crosta)}
+.ped fieldset{border:0;padding:0;display:grid;gap:10px;margin-bottom:18px;min-width:0}
+.ped legend{font-family:Bungee,sans-serif;font-size:20px;margin-bottom:12px}
+.ped fieldset label{display:block;padding:14px 16px;border:2px solid #d9c7a8;border-radius:4px;font-weight:600;cursor:pointer}
+.ped fieldset label input{margin-right:10px;accent-color:var(--tomate);transform:scale(1.2)}
+.ped label:has(input[type=checkbox]:checked){background:var(--tomate);border-color:var(--tomate);color:#fff}
+.ped label:has(:focus-visible){outline:3px solid var(--cacau);outline-offset:2px}
+.ped input[type=text]{width:100%;padding:14px;border:2px solid #d9c7a8;border-radius:4px;font:inherit;margin:8px 0 16px}
+.ped [data-msg]{background:var(--creme);padding:14px;border-radius:4px;font-size:15px;margin-bottom:18px}
+.ped .btn{display:block}
+/* duvidas */
+.duv{background:var(--cacau);color:var(--creme)}
+.duv details{border-top:2px solid #4a322a;padding:20px 0;max-width:760px}
+.duv details:last-of-type{border-bottom:2px solid #4a322a}
+.duv summary{font-family:Bungee,sans-serif;font-size:19px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:14px;min-height:44px;align-items:center}
+.duv summary::-webkit-details-marker{display:none}
+.duv summary:after{content:"+";color:var(--crosta);font-size:28px}
+.duv details[open] summary:after{content:"–"}
+.duv details p{margin-top:12px;color:#eadcc6;max-width:56ch}
+/* horario */
+.hor .g{display:grid;gap:30px;grid-template-columns:minmax(0,1fr)}
+.hor ul{list-style:none;padding:0;max-width:460px}
+.hor li{display:flex;justify-content:space-between;gap:14px;padding:13px 0;border-bottom:2px solid #d9c7a8;font-weight:600}
+.hor li span:last-child{text-align:right}
+.hor address{font-style:normal;font-size:19px;margin-bottom:20px}
+@media(min-width:800px){.hor .g{grid-template-columns:1fr 1fr;gap:60px}}
+footer{background:var(--tomate);color:#fff;text-align:center;padding:34px var(--m) 110px;font-weight:800}
+footer small{display:block;font-weight:400;margin-top:6px}
+.fixo{position:fixed;left:var(--m);right:var(--m);bottom:16px;z-index:9;transform:translateY(170%);transition:transform .35s ease;box-shadow:0 6px 18px #0005}
+.fixo.v{transform:none}
+@media(min-width:900px){.fixo{left:auto;width:260px}}
+@media(prefers-reduced-motion:reduce){.fixo{transition:none}}
+</style></head><body>
+<header class="topo dark">
+ <div class="foto" data-abre="0"><img src="img/hero.jpg" alt="Bolo de chocolate com morangos" width="1200" height="1200" fetchpriority="high"></div>
+ <div class="tx">
+  <div class="lab" data-abre="1">PADARIA · SÃO ROQUE · ITABUNA</div>
+  <h1 data-abre="2">Padaria <em>Pão Crocante</em></h1>
+  <p data-abre="3">Bolo, pudim, doce de abacaxi e café da manhã na Av. Bionor Rebouças Brandão.</p>
+  <div class="bt" data-abre="4" data-cta-topo>
+   <a class="btn" data-btn href="https://wa.me/5573988355098?text=Oi%2C%20Padaria%20P%C3%A3o%20Crocante%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+   <a class="btn o" data-btn href="#vitrine">Ver o que tem</a>
+  </div>
+ </div>
+</header>
+<div class="tira">4,8 no Google · 163 avaliações</div>
+
+<section class="vit wrap" id="vitrine">
+ <div class="lab">NA VITRINE</div>
+ <h2>Escolha e peça</h2>
+ <p class="sub">Toque no item e a mensagem já sai pronta no WhatsApp. Os valores a gente passa na conversa.</p>
+ <div class="cards">
+  <article class="card" data-entra="foto"><div class="pic"><img src="img/abacaxi.jpg" alt="Doce com abacaxi" loading="lazy" width="900" height="990"></div><div class="in"><h3>Doce com abacaxi</h3><p>Fatias com abacaxi e calda dourada.</p><a class="btn" data-btn href="https://wa.me/5573988355098?text=Oi%2C%20Padaria%20P%C3%A3o%20Crocante%21%20Vim%20pelo%20site%20e%20quero%20o%20doce%20com%20abacaxi.%20Tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+  <article class="card" data-entra="foto"><div class="pic"><img src="img/cafe.jpg" alt="Café da manhã" loading="lazy" width="900" height="990"></div><div class="in"><h3>Café da manhã</h3><p>Café, ovos e fruta numa mesa para começar o dia.</p><a class="btn" data-btn href="https://wa.me/5573988355098?text=Oi%2C%20Padaria%20P%C3%A3o%20Crocante%21%20Vim%20pelo%20site%20e%20quero%20saber%20do%20caf%C3%A9%20da%20manh%C3%A3.%20O%20que%20vem%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Perguntar</a></div></article>
+  <article class="card" data-entra="foto"><div class="pic"><img src="img/morango.jpg" alt="Bolo de chocolate com morangos" loading="lazy" width="900" height="990"></div><div class="in"><h3>Bolo de chocolate com morangos</h3><p>Cobertura de chocolate e morangos por cima.</p><a class="btn" data-btn href="https://wa.me/5573988355098?text=Oi%2C%20Padaria%20P%C3%A3o%20Crocante%21%20Vim%20pelo%20site%20e%20quero%20o%20bolo%20de%20chocolate%20com%20morangos.%20Tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+  <article class="card" data-entra="foto"><div class="pic"><img src="img/pudim.jpg" alt="Pudim" loading="lazy" width="900" height="990"></div><div class="in"><h3>Pudim</h3><p>Pudim com calda, na embalagem para levar.</p><a class="btn" data-btn href="https://wa.me/5573988355098?text=Oi%2C%20Padaria%20P%C3%A3o%20Crocante%21%20Vim%20pelo%20site%20e%20quero%20o%20pudim.%20Tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+  <article class="card" data-entra="foto"><div class="pic"><img src="img/calda.jpg" alt="Bolo de chocolate com calda" loading="lazy" width="900" height="990"></div><div class="in"><h3>Bolo de chocolate com calda</h3><p>Chocolate escorrendo pela lateral e detalhes no topo.</p><a class="btn" data-btn href="https://wa.me/5573988355098?text=Oi%2C%20Padaria%20P%C3%A3o%20Crocante%21%20Vim%20pelo%20site%20e%20quero%20o%20bolo%20de%20chocolate%20com%20calda.%20Tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+ </div>
+</section>
+
+<section class="frase dark"><p data-palavras>Padaria de bairro, mesa posta e pão no balcão.</p><small>SÃO ROQUE · ITABUNA</small></section>
+
+<section class="casa wrap">
+ <div class="g">
+  <div data-entra="foto"><div class="pic"><img src="img/fachada.jpg" alt="Fachada da Padaria e Conveniência" loading="lazy" width="1200" height="675"></div></div>
+  <div><div class="lab">A CASA</div><h2>No São Roque</h2>
+   <p>A padaria fica na Av. Bionor Rebouças Brandão, no bairro São Roque, em Itabuna.</p>
+   <p>Nota 4,8 no Google, com 163 avaliações de quem já passou por lá.</p>
+   <a class="btn" data-btn href="https://maps.google.com/?cid=4462884088121287651" target="_blank" rel="noopener">Ver no mapa</a></div>
+ </div>
+</section>
+
+<section class="gal"><div class="wrap"><div class="lab">DE PERTO</div><h2>Olha a mesa</h2>
+ <div class="gr">
+  <div class="w"><img src="img/g1.jpg" alt="Doce com abacaxi de perto" loading="lazy"></div>
+  <img src="img/g3.jpg" alt="Morangos sobre o chocolate" loading="lazy"><img src="img/g5.jpg" alt="Pudim de perto" loading="lazy">
+  <img src="img/g6.jpg" alt="Calda de chocolate" loading="lazy"><img src="img/g7.jpg" alt="Xícara de café" loading="lazy">
+  <div class="w"><img src="img/g8.jpg" alt="Prato do café da manhã" loading="lazy"></div>
+  <img src="img/g2.jpg" alt="Fatia de doce com abacaxi" loading="lazy"><img src="img/g4.jpg" alt="Bolo de morangos" loading="lazy">
+ </div></div></section>
+
+<section class="dep dark"><div class="wrap"><div class="lab">QUEM DEU 5 ESTRELAS</div><h2>No Google</h2>
+ <div class="l">
+  <blockquote data-entra="sobe"><div class="est">★★★★★</div><p>Um atendimento maravilhoso, uma equipe muito atenciosa, educada. Eu saio de onde moro para tomar café aí sempre que posso, 10KM de distância.<br>Um ambiente muito aconchegante.</p><cite>Gabriel L., no Google</cite></blockquote>
+  <blockquote data-entra="sobe"><div class="est">★★★★★</div><p>Foi incrível encontrar uma padaria aqui em Itabuna que servisse o pão da minha infância em Salvador. O pão é maravilhoso, o ambiente é limpo e agradável. Para quem duvidar se o lugar é bom, basta olhar o tamanho da fila que fica para comprar pão.<br>Recomendo MUITO</p><cite>Gabriel C., no Google</cite></blockquote>
+ </div></div></section>
+
+<section class="ped wrap" id="pedido"><div class="lab">PEDIDO</div><h2>Monte o seu pedido</h2>
+ <form data-pedido="5573988355098" data-oi="Oi, Padaria Pão Crocante! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+  <fieldset><legend>O que vai hoje?</legend>
+   <label><input type="checkbox" value="doce com abacaxi">Doce com abacaxi</label>
+   <label><input type="checkbox" value="café da manhã">Café da manhã</label>
+   <label><input type="checkbox" value="bolo de chocolate com morangos">Bolo de chocolate com morangos</label>
+   <label><input type="checkbox" value="pudim">Pudim</label>
+   <label><input type="checkbox" value="bolo de chocolate com calda">Bolo de chocolate com calda</label>
+  </fieldset>
+  <label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+  <p data-msg aria-live="polite">Oi, Padaria Pão Crocante! Vim pelo site e quero fazer um pedido.</p>
+  <a class="btn" data-btn data-envia href="https://wa.me/5573988355098" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+ </form></section>
+
+<section class="duv"><div class="wrap"><div class="lab">DÚVIDAS</div><h2>Antes de pedir</h2>
+ <details><summary>Como faço o pedido?</summary><p>Marque o que quer no formulário acima ou toque em "Pedir este" em um item. A mensagem sai pronta no WhatsApp.</p></details>
+ <details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa, no WhatsApp.</p></details>
+ <details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+ <details><summary>Qual o horário?</summary><p>De segunda a sexta, das 6h às 21h. Sábado e domingo, das 6h às 12h e das 16h às 21h.</p></details>
+ <details><summary>Dá para ir até a padaria?</summary><p>Dá sim: Av. Bionor Rebouças Brandão, bairro São Roque, Itabuna.</p></details>
+</div></section>
+
+<section class="hor wrap"><div class="g"><div><div class="lab">ONDE E QUANDO</div><h2>Horário e endereço</h2>
+ <address>Av. Bionor Rebouças Brandão<br>São Roque, Itabuna - BA<br>CEP 45603-583</address>
+ <a class="btn" data-btn href="https://wa.me/5573988355098?text=Oi%2C%20Padaria%20P%C3%A3o%20Crocante%21%20Vim%20pelo%20site%20e%20tenho%20uma%20d%C3%BAvida." target="_blank" rel="noopener">Chamar no WhatsApp</a></div>
+ <ul><li><span>Segunda a sexta</span><span>6h às 21h</span></li><li><span>Sábado</span><span>6h às 12h · 16h às 21h</span></li><li><span>Domingo</span><span>6h às 12h · 16h às 21h</span></li></ul></div></section>
+<footer>Padaria Pão Crocante<small>São Roque · Itabuna - BA</small></footer>
+<a class="btn fixo" data-btn href="https://wa.me/5573988355098?text=Oi%2C%20Padaria%20P%C3%A3o%20Crocante%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+<script>(function(){var b=document.querySelector('.fixo');function f(){b.classList.toggle('v',scrollY>700)}addEventListener('scroll',f,{passive:true});f()})()</script>
+<script src="kit.js" defer></script>
+</body></html>
